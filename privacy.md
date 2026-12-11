@@ -9,7 +9,7 @@ agent's replies on your glasses.
 
 ## Data the app handles
 | Data | Why | Where it goes | How long |
-|-|-|-|-|
+|---|---|---|---|
 | Text of your requests (from RayNeo's speech recognition or typing) | To deliver your request to your agent | Posted, as you, to the Slack channel you set, via Slack's API (slack.com) | Kept in your Slack workspace under your Slack settings; the app keeps only the latest request in memory while running |
 | Replies posted in that channel or thread | To show them on your glasses | Read from Slack and shown on your glasses and phone | Only the latest reply is kept in memory while the app runs |
 | Your Slack user token, channel ID and agent name | To connect to your Slack | Stored only on your phone in the app's local storage | Until you tap Disconnect or uninstall the app |
