@@ -3,11 +3,13 @@
 Last updated: December 11, 2026. Developer: Maternco, LLC, contact: chris@maternco.com.
 
 ## What the app does
+
 Agent Relay sends requests you speak or type to a Slack channel you choose, so that an AI
 agent you have connected to your own Slack workspace can act on them, and shows the
 agent's replies on your glasses.
 
 ## Data the app handles
+
 | Data | Why | Where it goes | How long |
 |---|---|---|---|
 | Text of your requests (from RayNeo's speech recognition or typing) | To deliver your request to your agent | Posted, as you, to the Slack channel you set, via Slack's API (slack.com) | Kept in your Slack workspace under your Slack settings; the app keeps only the latest request in memory while running |
@@ -22,9 +24,11 @@ agent's replies on your glasses.
 - Network access is limited to slack.com.
 
 ## Your choices
+
 - Tap **Disconnect Slack and delete saved settings** to remove your token from the phone.
 - Revoke the token any time by uninstalling your Slack app.
 - Delete posted messages in Slack.
 
 ## Contact
+
 chris@maternco.com
